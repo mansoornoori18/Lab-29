@@ -1,0 +1,20 @@
+Project Overview:
+This project simulates bunny populations in different regions over time. The program shows how bunnies grow, age, have babies, and die. It helps us see how populations change in each region during a set number of time periods.
+
+Implementation:
+The program uses a std::map where each key is a region name. The value is a std::array of three std::lists: one for baby bunnies, one for adult bunnies, and one for old bunnies.
+
+The program will read the initial population from an external file with at least 100 lines. It will display the starting population and simulate 25 time periods.
+
+Simulated Events:
+During each time period:
+
+Babies grow into adults.
+
+Adults grow old.
+
+Some bunnies die.
+
+New bunnies may be born.
+
+The program prints the population after each time period so users can see how it changes over time.
